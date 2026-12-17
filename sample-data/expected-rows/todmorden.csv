@@ -1,0 +1,11 @@
+page,project,type,requirement,value
+6,Both,deadline,"Tender return, by email",4pm 2 January 2025
+42,Both,validity,"Tender must remain open for acceptance until",25 February 2025
+6,Bandstand,evaluation,"Evaluation weighting","40% price / 60% quality"
+6,Bowling Pavilion,evaluation,"Evaluation weighting","70% price / 30% quality"
+8,Both,programme,"Proposed site commencement",17 February 2025
+8,Both,programme,"Proposed completion",26 September 2025
+21,Both,format,"Tender must be submitted in Word format, not PDF",
+24,Both,compliance,"Part C certificates must be signed (pass/fail)",
+60,Bandstand,pricing,"Bill of quantities is a blank placeholder: no priced items found",
+61,Bowling Pavilion,pricing,"Bill of quantities is a blank placeholder: no priced items found",

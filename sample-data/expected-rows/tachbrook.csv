@@ -1,0 +1,24 @@
+page,category,ref,description,item_type,quantity,unit
+9,Other costs and day works,1.01,"Contract Preliminaries: costs not covered elsewhere",lump_sum,,item
+9,Other costs and day works,1.02,"Day Works Rate for miscellaneous works",dayworks,1,person day
+9,Other costs and day works,1.03,"Day Works Rate for Excavator and driver",dayworks,1,day
+9,Other costs and day works,1.04,"Day Works Rate for Dumper and driver",dayworks,1,day
+10,Car park and driveway works,2.1,"Set up site (safety fencing, material compound, welfare)",lump_sum,1,item
+10,Car park and driveway works,2.2,"Prepare existing grass surface by removal of turf and topsoil (100mm)",measured,472,m2
+10,Car park and driveway works,2.3,"Supply and install Bodpave 85 geo-cell grid (40mm thickness)",measured,472,m2
+10,Car park and driveway works,2.4,"1.5m width tarmac footpath",measured,38,m2
+10,Car park and driveway works,2.5,"Supply and install timber post and rail fencing",measured,27,Lin m
+10,Car park and driveway works,2.6,"Supply and install timber vehicle gate",lump_sum,1,item
+10,Car park and driveway works,2.7,"Supply and install timber knee rail",measured,25,Lin m
+10,Car park and driveway works,2.8,"Provide C25 concrete base for solar bollards (500mm x 500mm)",measured,4,No.
+11,Car park and driveway works,2.9,"Supply and install surface mounted solar bollards",measured,4,No.
+11,Car park and driveway works,2.10,"Supply and plant individual trees",measured,5,No.
+11,Car park and driveway works,2.11,"Supply and plant hedgerow",measured,25,Lin m
+11,Car park and driveway works,2.12,"Supply and plant bulb species",lump_sum,1,item
+11,Car park and driveway works,2.13,"Excavate and provide 1.7m x 1.5m C25 concrete pad to a depth of 300mm",measured,3,No.
+11,Car park and driveway works,2.14,"Supply picnic benches and affix to concrete pad",measured,3,No.
+11,Car park and driveway works,2.15,"Excavate trench to 600mm and install electric cable in ducting",measured,97,Lin m
+11,Car park and driveway works,2.16,"Excavate and provide 0.5m x 0.5m C25 concrete pad to a depth of 300mm",measured,2,No.
+11,Car park and driveway works,2.17,"Re-surface driveway",measured,770,m2
+11,Car park and driveway works,2.18,"Provide and install concrete edging (914 x 150 x 50mm)",measured,210,Lin m
+11,Car park and driveway works,2.19,"Leave site clean and tidy on completion",lump_sum,1,item

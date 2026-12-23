@@ -1,18 +1,18 @@
 page,category,ref,description,item_type,quantity,unit
-50,General,,"To act as Principal Designer wrt CDM Regs",lump_sum,,
-50,General,,"To act as Principal Contractor wrt CDM Regs",lump_sum,,
-50,Design,,"Design",lump_sum,,
-50,Design,,"Topographical survey (if needed)",lump_sum,,
-50,Design,,"Clearance for topographical survey (if needed)",lump_sum,,
-50,Design,,"Obtaining Consents (if necessary)",lump_sum,,
-50,Design,,"Studies to support Consent Application (if needed)",lump_sum,,
-50,Build,,"Mobilisation",lump_sum,,
-50,Build,,"Retaining wall (gabions)",lump_sum,,
-50,Build,,"Resurfacing",lump_sum,,
-50,Build,,"Drainage (protection)",lump_sum,,
-50,Build,,"Adjacent properties (protection)",lump_sum,,
-50,Build,,"Provision & installation of planters (4no.)",lump_sum,4,nr
-50,Build,,"Provision & installation of bench (1no.)",lump_sum,1,nr
-50,Build,,"Provision & installation of wooden open boarded fencing",lump_sum,,
-51,Dayworks,,"Gang of 2 people for 1 day",dayworks,1,day
-51,Dayworks,,"Plant & machinery % uplift on costs",percentage,,
+55,General,,"To act as Principal Designer wrt CDM Regs",lump_sum,,
+55,General,,"To act as Principal Contractor wrt CDM Regs",lump_sum,,
+55,Design,,"Design",lump_sum,,
+55,Design,,"Topographical survey (if needed)",lump_sum,,
+55,Design,,"Clearance for topographical survey (if needed)",lump_sum,,
+55,Design,,"Obtaining Consents (if necessary)",lump_sum,,
+55,Design,,"Studies to support Consent Application (if needed)",lump_sum,,
+55,Build,,"Mobilisation",lump_sum,,
+55,Build,,"Retaining wall (gabions)",lump_sum,,
+55,Build,,"Resurfacing",lump_sum,,
+55,Build,,"Drainage (protection)",lump_sum,,
+55,Build,,"Adjacent properties (protection)",lump_sum,,
+55,Build,,"Provision & installation of planters (4no.)",lump_sum,4,nr
+55,Build,,"Provision & installation of bench (1no.)",lump_sum,1,nr
+55,Build,,"Provision & installation of wooden open boarded fencing",lump_sum,,
+56,Dayworks,,"Gang of 2 people for 1 day",dayworks,1,day
+56,Dayworks,,"Plant & machinery % uplift on costs",percentage,,

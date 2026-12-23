@@ -1,6 +1,15 @@
 page,category,ref,description,quantity,unit
+58,Essential Works,C," railings to front elevation; including grubbing up 
+ foundations",21,m
 58,Essential Works,D,"block internal walls 100 thick",117,m2
 58,Essential Works,E,"plasterboard stud wall 100 thick",14,m2
 58,Essential Works,F,"existing steel balcony structure to front elevation",,item
-58,Essential Works,G,"carefully remove existing door and frame approximately 800 x 1900; external",1,nr
-58,Essential Works,H,"carefully remove existing door and frame approximately 1600 x 2100; external",1,nr
+59,Essential Works,G,"carefully remove exis ng window approximately 1200 x
+ 450; including removing exis ng windowboard",1,nr
+59,Essential Works,H,"carefully remove existing door and frame approximately 1250 x 900; external",1,nr
+59,Essential Works,J," carefully remove exis ng window approximately 1300 x
+ 1300; including removing exis ng windowboard",1,nr
+59,Essential Works,K," carefully remove exis ng window approximately 1450 x
+ 400; including removing exis ng windowboard",2,nr
+60, Removing exisng bar store fi ngs including 
+ cupboards, worktops, shelving, appliances etc",,item
